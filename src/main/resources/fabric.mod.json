@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "economymod",
+  "version": "${version}",
+  "name": "Economy Mod",
+  "description": "A Fabric economy mod for 1.21.1 with scoreboard display, Text Placeholder API support, Vault-like commands, QuickShop-style chest shops and a global market.",
+  "authors": ["你的名字"],
+  "contact": {
+    "sources": "https://github.com/你的用户名/economymod"
+  },
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "io.github.economymod.EconomyMod"
+    ]
+  },
+  "mixins": [
+    "economymod.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.21.x",
+    "fabric-api": "*",
+    "placeholder-api": ">=2.0.0"
+  }
+}
